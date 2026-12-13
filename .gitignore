@@ -1,7 +1,0 @@
-dist/
-site.tar.gz
-accounts.js
-
-.wrangler/
-logins.txt
-node_modules/
